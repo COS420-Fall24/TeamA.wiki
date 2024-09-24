@@ -1,4 +1,4 @@
-## Communication Policy
+## Communications Policy
 
 ## Attendance Policy
 
