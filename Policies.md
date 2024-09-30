@@ -1,12 +1,12 @@
 ## Communications Policy
-When individually mentioned or group mentioned, will be expected to respond within 48 hours.
-
-All members will check Discord once a day.
-
-All members will use @everyone to get the group's attention when needed.
+- Inclusivity of Voices: Every team member's opinion holds value; decisions should reflect collective input.
+- Constructive Feedback: Prioritize constructive feedback over negative criticism to foster a supportive environment.
+- Project Transparency: Utilize project management tools, such as GitHub Issues, to keep team members informed about ongoing tasks and progress.
+- Addressing Roadblocks: If you encounter a roadblock, promptly notify the Team A Discord channel to facilitate collaborative problem-solving.
+- Availability Communication: Regularly update team members regarding your availability to ensure effective coordination.
+- Commit Practices: Ensure Git commits are descriptive and focused on a single update, promoting clarity in version control.
 
 ## Attendance Policy
-Will attend all scheduled meetings, if absent notify beforehand.
-5 unexcused absences will result in be determined punishment
-
-TODO
+- Meeting Attendance: Team members are expected to attend all scheduled meetings. If unable to attend, prior notification is required.
+- Absence Accountability: Unexcused absences will be formally noted.
+- Disciplinary Measures: Accumulated unexcused absences may result in disciplinary action by the team, in accordance with team guidelines.
