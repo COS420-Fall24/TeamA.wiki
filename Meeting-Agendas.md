@@ -11,6 +11,7 @@ Tuesday, Oct 1, 2024, from 5 - 6 pm over Team A Discord Voice Channel
 
 ### Deliverable 0 Project
 - Discuss Feedback received from Dr. Greg
+- Fix criticism provided on problem statement #1
 - Replace problem statement #2 with "lower-income tech job" problem assigned by Dr. Greg
 - Discuss GitHub wiki improvements
 - Work on assigned GitHub tasks
