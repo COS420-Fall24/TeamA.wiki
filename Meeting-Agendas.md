@@ -1,3 +1,22 @@
+# 10/3/24 Agenda
+
+## When
+
+Tuesday, Oct 3, 2024, from 5 - 6 pm over Team A Discord Voice Channel
+
+## Discussion
+
+### Scrum Review
+- Kick-off sprint for Deliverable 1
+
+### Deliverable 0 Project
+- Discuss upcoming feedback by Dr. Greg
+- Make any last-minute changes as needed
+
+### Deliverable 1 Project
+- Read over the scope of the project
+- Assign tasks to team members
+
 # 10/1/24 Agenda
 
 ## When
