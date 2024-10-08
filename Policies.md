@@ -1,3 +1,43 @@
+## Quality Check Policy
+
+### Assigning a Reviewer
+
+1. **Comment on the Task:**  
+   Tag the reviewer by writing something like `@name for review:`
+
+2. **Provide Context:**  
+   Include a few bulletin points explaining what was done, or say “see assigned comments” if you’ve added specific comments in the document. Then add comments on the document on the relevant parts and assign the comments to the reviewer.
+
+3. **Check Rubric Info:**  
+   Ensure the task description in the kanban includes the rubric and grading comments. If it’s missing, please add it.
+
+4. **Move the Task:**  
+   Move the Kanban task to the "Waiting for Review" lane.
+
+### Reviewing the Work
+
+1. **Open the Task:**  
+   Check the task guidelines and relevant examples in the kanban.
+
+2. **Compare Work:**  
+   Review the submitted work against the task description and examples to ensure quality and completeness.
+
+3. **Check Edit History:**  
+   Look at the edit history to see what changes were made.
+
+4. **Ask Questions:**  
+   If you have any doubts or need clarification, comment on the kanban task or document to ask the author.
+
+5. **Handle Issues:**  
+   - If the work needs minor fixes, the reviewer can make them.
+   - For more extensive changes, move the task back to "In Progress" on the kanban and explain what needs fixing.
+
+6. **Advance or Comment:**  
+   If the work passes, move it forward. If the reviewer did any edits they should leave a rough percentage of the task they fixed.
+
+## Team Support
+We want to foster a collaborative and positive environment. Always assume a teammate did their best. Problems should be resolved in a civil matter, and work should be done to understand the root cause of the problem - not caused by the individuals themselves.
+
 ## Communications Policy
 ### General
 - Inclusivity of Voices: Every team member's opinion holds value; decisions should reflect collective input.
