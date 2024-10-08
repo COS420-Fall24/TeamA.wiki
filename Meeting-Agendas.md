@@ -1,3 +1,20 @@
+# 10/8/24 Agenda
+
+## When
+
+Tuesday, Oct 8, 2024, from 5 - 6 pm over Team A Discord Voice Channel
+
+## Discussion
+
+### Stand Up
+- Discuss our tasks and the amount of progress done
+
+### Deliverable 1 Project
+- Discuss any necessary modifications to tasks
+- Re-assign tasks to each other if needed
+- Coordinate time to work on tasks with each other (if needed)
+- Discuss project-specific details (language, web/app, etc.)
+
 # 10/3/24 Agenda
 
 ## When
