@@ -52,6 +52,7 @@ We want to foster a collaborative and positive environment. Always assume a team
 - Team members should have notifications on for 'All Messages' in the Team A channel.
 - Pings should be reserved for whenever assistance is needed.
 - Team members should respond to pings within 24 hours, ideally 8 or under.
+- Team members should refrain from using invisible mode because it makes it hard to determine if you are available.
 ## Attendance Policy
 - Meeting Attendance: Team members are expected to attend all scheduled meetings. If unable to attend, prior notification is required.
 - Absence Accountability: Unexcused absences will be formally noted.
