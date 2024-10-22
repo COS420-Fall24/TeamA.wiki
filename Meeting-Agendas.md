@@ -1,3 +1,17 @@
+# 10/22/24 Agenda
+
+## When
+
+Tuesday, Oct 22, 2024, from 5 - 6 pm over Team A Discord Voice Channel
+
+## Discussion
+
+### Deliverable
+- Discuss our tasks and the amount of progress done
+- Discuss any necessary modifications to tasks
+- Perform team reviews on completed tasks
+- Prepare deliverable for submission by the end of the day
+
 # 10/17/24 Agenda
 
 ## When
