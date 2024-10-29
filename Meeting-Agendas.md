@@ -1,3 +1,16 @@
+# 10/29/24 Agenda
+
+## When
+
+Tuesday, Oct 29, 2024, from 5 - 6 pm over Team A Discord Voice Channel
+
+## Discussion
+
+### Deliverable 3 Project
+- Review feedback for Deliverable 2
+- Assign revision tasks for Deliverable 2
+- Discuss progress on Deliverable 3
+
 # 10/24/24 Agenda
 
 ## When
