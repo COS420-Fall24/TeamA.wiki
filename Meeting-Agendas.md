@@ -1,3 +1,15 @@
+# 11/12/24 Agenda
+
+## When
+
+Tuesday, Nov 12, 2024, from 5 - 6 pm over Team A Discord Voice Channel
+
+## Discussion
+
+### Deliverable 4 Project
+- Read over the scope of the project
+- Assign tasks to team members
+
 # 10/29/24 Agenda
 
 ## When
