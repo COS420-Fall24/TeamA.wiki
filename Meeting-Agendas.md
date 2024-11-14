@@ -1,3 +1,19 @@
+# 11/14/24 Agenda
+
+## When
+
+Tuesday, Nov 14, 2024, from 5 - 6 pm over Team A Discord Voice Channel
+
+## Discussion
+
+### Scoping
+- Discuss project scope with Greg
+- Start developing what content will appear on the website.
+
+### Deliverable 4 Project
+- Read over the scope of the project
+- Assign tasks to team members
+
 # 11/12/24 Agenda
 
 ## When
