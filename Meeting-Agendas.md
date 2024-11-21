@@ -7,6 +7,7 @@ Thursday, Nov 21, 2024, from 5 - 6 pm over Team A Discord Voice Channel
 ## Discussion
 
 ### Deliverable 4 Project
+- Move documents into TeamA shared folder on Google Drive
 - Review work done on tasks
 - Discuss needed changes
 - Demonstrate new core features
