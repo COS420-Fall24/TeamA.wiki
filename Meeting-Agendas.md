@@ -1,3 +1,15 @@
+# 12/3/24 Agenda
+
+## When
+
+Tuesday, Dec 3, 2024, from 5 - 6 pm over Team A Discord Voice Channel
+
+## Discussion
+
+### Deliverable 5
+- Discuss our tasks and the amount of progress done
+- Discuss any necessary modifications to tasks
+
 # 11/26/24 Agenda
 
 ## When
